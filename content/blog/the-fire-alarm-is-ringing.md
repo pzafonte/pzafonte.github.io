@@ -4,10 +4,10 @@ draft: false
 title: "The fire alarm is ringing: what should Bitcoin do?"
 ---
 
-The fire alarm was pulled. We don't know if the fire is actually there, but
-whether this is a fire drill or the real thing, Bitcoin is working out how to
-survive a break in secp256k1, the elliptic curve behind its signatures. The
-break could come from a recently claimed cryptanalytic advance or from a
+The fire alarm was pulled. We don't know yet if there is a fire, but drill or
+not, Bitcoin is working out how to survive a break in secp256k1, the
+elliptic curve behind its signatures. The break could come from a recently
+claimed cryptanalytic advance or from a
 future quantum computer. AntoineP's proposal pairs a post-quantum hash-based
 signature scheme, SHRINCS, with P-521, a NIST curve from around 1999 to 2000,
 for use during the transition.[^proposal][^babbush] Whatever you think about
